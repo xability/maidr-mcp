@@ -2,6 +2,23 @@
 
 <!-- version list -->
 
+## v0.2.0 (2026-12-07)
+
+### Bug Fixes
+
+- **deps**: Load maidr.js 5.0.0
+  ([`304c18f`](https://github.com/xability/maidr-mcp/commit/304c18fdac1d7710badbdbc6817b0d3f3656d7c2))
+
+### Chores
+
+- Relicense under MIT ([#20](https://github.com/xability/maidr-mcp/pull/20),
+  [`266498e`](https://github.com/xability/maidr-mcp/commit/266498eb62aa32f898f8e9bd723e24e2f2fe86cf))
+
+### Breaking Changes
+
+- Maidr-mcp is now licensed under the MIT License instead of GPL-3.0-or-later.
+
+
 ## v0.1.5 (2026-11-23)
 
 ### Bug Fixes

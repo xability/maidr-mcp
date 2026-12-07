@@ -1,6 +1,6 @@
 [project]
 name = "maidr-mcp"
-version = "0.1.5"
+version = "0.2.0"
 description = "MCP server that shows accessible maidr charts in ChatGPT and Claude conversations, and lets the model move the reader through them"
 readme = "README.md"
 license = "MIT"
