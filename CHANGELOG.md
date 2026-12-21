@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.2 (2026-12-21)
+
+### Bug Fixes
+
+- **deps**: Load maidr.js 5.2.0
+  ([`a21b102`](https://github.com/xability/maidr-mcp/commit/a21b102215b875ef9dbebbca7cdf7aba57c175e8))
+
+
 ## v0.2.1 (2026-12-14)
 
 ### Bug Fixes
